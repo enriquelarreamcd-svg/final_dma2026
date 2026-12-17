@@ -1,0 +1,11 @@
+# Ejercicios 2, 8 y 9. Instalar en un entorno aparte: lifelines exige pandas < 3.
+scikit-learn
+pandas<3
+numpy
+scipy
+matplotlib
+seaborn
+tensorflow
+pygad
+lifelines
+jupyterlab
